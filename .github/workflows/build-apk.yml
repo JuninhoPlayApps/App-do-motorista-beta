@@ -25,11 +25,6 @@ jobs:
           gradle-version: "8.5"
           cache-disabled: true
 
-      - name: Instalar plataforma e ferramentas Android 34
-        run: |
-          yes | sdkmanager --licenses
-          sdkmanager "platforms;android-34" "build-tools;34.0.0" "platform-tools"
-
       - name: Compilar o APK debug
         run: |
           cd apk-beta
